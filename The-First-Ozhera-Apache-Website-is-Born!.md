@@ -16,3 +16,5 @@ We will continue to improve the Ozhera website, making it a more attractive and 
 ## Acknowledgement:
 
 Thank you to everyone who contributed to the Ozhera project and website development!
+
+The website was built using the [ozhera-site](https://github.com/apache/ozhera-site) repository. This repository contains all the source code and documentation for the website.
